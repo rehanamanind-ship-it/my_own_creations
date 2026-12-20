@@ -2,4 +2,5 @@
 codebases and projects which i have built by myself handwritten
 
 this includes as follows:
-project password generator
+project password generator,
+project finance_tracker(on version 0.1.0)
